@@ -1,0 +1,171 @@
+{
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": false,
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "editor.codeActionWidget.showHeaders": true,
+    "editor.fontFamily": "'JetBrains Mono Medium'",
+    "terminal.integrated.fontFamily": "Iosevka Term Medium",
+    "editor.fontLigatures": true,
+    "editor.fontVariations": true,
+    "editor.fontSize": 13.5,
+    "workbench.startupEditor": "none",
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "keyword",
+                ],
+                "settings": {
+                    "fontStyle": "italic",
+                },
+            },
+            {
+                "scope": [
+                    "variable.language.this",
+                ],
+                "settings": {
+                    "fontStyle": "italic",
+                    "foreground": "#4be1fc"
+                },
+            },
+            {
+                "scope": [
+                    "constant.numeric",
+                ],
+                "settings": {
+                    "foreground": "#61ebfd",
+                },
+            },
+            {
+                "scope": [
+                    "constant.language.boolean",
+                ],
+                "settings": {
+                    "foreground": "#61ebfd",
+                },
+            },
+            {
+                "scope": [
+                    "support.type",
+                ],
+                "settings": {
+                    "foreground": "#8d81ff",
+                },
+            },
+            {
+                "scope": [
+                    "entity.other",
+                ],
+                "settings": {
+                    "foreground": "#8d81ff",
+                },
+            },
+            {
+                "name": "component tags",
+                "scope": [
+                    // "entity.name.tag", // HTML tags
+                    "support.class.component", // JSX/TSX Component tags
+                ],
+                "settings": {
+                    "foreground": "#8d81ff",
+                }
+            },
+            {
+                "scope": [
+                    "entity.name.type.class"
+                ],
+                "settings": {
+                    "foreground": "#81ffcf",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": "entity.name.type.ts",
+                "settings": {
+                    "foreground": "#8d81ff" // Exemplo: cor azul-claro para type aliases
+                }
+            },
+            {
+                "scope": "entity.name.type.inteface.ts",
+                "settings": {
+                    "foreground": "#81d1ff" // Exemplo: cor azul-claro para type aliases
+                }
+            },
+        ],
+    },
+    "mssql.connectionGroups": [
+        {
+            "name": "ROOT",
+            "id": "ROOT"
+        }
+    ],
+    "mssql.connections": [
+        {
+            "authenticationType": "SqlLogin",
+            "connectTimeout": 30,
+            "applicationName": "vscode-mssql",
+            "applicationIntent": "ReadWrite",
+            "server": "DESKTOP-JETODGK\\MSSQLSERVER02",
+            "database": "",
+            "user": "admin",
+            "password": "",
+            "commandTimeout": 30,
+            "encrypt": "Optional",
+            "profileName": "admin",
+            "groupId": "ROOT",
+            "id": "93C0ED01-D179-48CF-8AA7-BF7939CE7711",
+            "profileSource": 0
+        }
+    ],
+    "apc.activityBar": {},
+    "apc.sidebar.titlebar": {
+        "fontSize": 11
+    },
+    "custom-ui-style.electron": {
+        "window.titleBarStyle": "native",
+        "customizeUI.titleBar": "inline",
+        "customizeUI.activityBar": "wide",
+        "customizeUI.stylesheet": {
+            // Center action items in .activitybar.
+            ".monaco-workbench .activitybar > .content :not(.monaco-menu) > .monaco-action-bar .action-item .action-label": "margin: 0 auto;",
+            // Show the host button, and make it as wide as the .activitybar.
+            ".statusbar #status\\.host": "width: 76px; background: [#555](https://github.com/lehni/vscode-titlebar-less-macos/issues/555) !important;",
+            ".statusbar #status\\.host .codicon": "margin: 0 auto;"
+        }
+    },
+    "editor.renderWhitespace": "boundary",
+    "window.menuBarVisibility": "visible",
+    "window.titleBarStyle": "custom",
+    "workbench.settings.applyToAllProfiles": [
+        "titlebarLess.showTrafficLights"
+    ],
+    "titlebarLess.showTrafficLights": false,
+    "apc.statusBar": {},
+    "workbench.activityBar.iconClickBehavior": "focus",
+    "git.confirmSync": false,
+    "msc.active": false,
+    "git.openRepositoryInParentFolders": "never",
+    "javascript.updateImportsOnFileMove.enabled": "never",
+    "typescript.updateImportsOnFileMove.enabled": "never",
+    "editor.wrapOnEscapedLineFeeds": true,
+    "editor.quickSuggestions": {
+        "other": "off"
+    },
+    "editor.suggest.selectionMode": "never",
+    "editor.inlineSuggest.enabled": false,
+    "sqlDatabaseProjects.dotnetSDK Location": "C:\\Users\\Lucas\\Documents\\PROJETO BACK-END\\PORTIFOLIO\\api-service-bank\\BACKEND",
+    "workbench.colorTheme": "Omni Dracula Theme Traditional",
+    "workbench.colorCustomizations": {
+        "editor.background": "#2b2b3b",
+        "terminal.background": "#2b2b3b"
+    },
+    "workbench.iconTheme": "material-icon-theme",
+    // "material-icon-theme.activeIconPack": "nest",
+    "material-icon-theme.files.associations": {
+        "*.controller.ts": "nest",
+        "*.controller.js": "nest",
+    },
+    "gpt-code.apiKey": " ",
+}
